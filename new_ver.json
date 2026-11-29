@@ -2,13 +2,13 @@
   "version": 2,
   "data": {
     "BASE": {
-      "version": "1.31.9-alpine"
+      "version": "1.31.10-alpine"
     },
     "NGINX": {
-      "version": "1.31.9",
-      "gitref": "refs/tags/release-1.31.9",
-      "revision": "a1cca947c70cbcfe210aa1c4b56dae4332cbd0c4",
-      "url": "https://github.com/nginx/nginx/releases/tag/release-1.31.9"
+      "version": "1.31.10",
+      "gitref": "refs/tags/release-1.31.10",
+      "revision": "9e468c776ede917fb6064d28b26b1e4d402773a8",
+      "url": "https://github.com/nginx/nginx/releases/tag/release-1.31.10"
     }
   }
 }
