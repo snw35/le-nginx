@@ -1,6 +1,6 @@
-FROM nginx:1.31.10-alpine
+FROM nginx:1.31.11-alpine
 
-ENV NGINX_VERSION 1.31.10
+ENV NGINX_VERSION 1.31.11
 
 COPY default.conf /etc/nginx/conf.d/default.conf
 
